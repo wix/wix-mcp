@@ -35,6 +35,22 @@ Depending on your client, you may be able to configure the MCP server through th
 - [Instructions for Windsurf](https://docs.windsurf.com/windsurf/mcp)
 - [Instructions for VS Code](https://code.visualstudio.com/docs/copilot/chat/mcp-servers#_add-an-mcp-server-to-your-workspace)
 - [Instructions for Gemini CLI](https://geminicli.com/docs/extensions/#installing-an-extension)
+- [Instructions for Agent Foundation (a13n)](https://a13n.dev/integrations/#wix)
+
+### Agent Foundation (a13n)
+
+Wix is listed as a built-in remote MCP preset in [Agent Foundation (a13n)](https://a13n.dev/integrations/#wix). Harness UI YAML configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-wix
+name: Wix
+transport:
+  url: https://mcp.wix.com/mcp
+  oauth:
+    registration: dcr
+```
 
 ## Available tools
 
